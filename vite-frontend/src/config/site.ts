@@ -7,7 +7,7 @@ const CACHE_PREFIX = "vite_config_";
 const VERSION = import.meta.env.VITE_APP_VERSION || "dev";
 const APP_VERSION = "1.0.3";
 const GITHUB_REPO =
-  import.meta.env.VITE_GITHUB_REPO || "https://github.com/Sagit-chu/flux-panel";
+  import.meta.env.VITE_GITHUB_REPO || "https://github.com/lukelane789/flvx";
 
 const getInitialConfig = () => {
   if (typeof window === "undefined") {
